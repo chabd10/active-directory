@@ -1,0 +1,20 @@
+# Virtual machine files and installers
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+
+# Windows temporary/system files
+Thumbs.db
+Desktop.ini
+*.tmp
+
+# Sensitive files
+*.key
+*.pem
+*.pfx
+credentials/
+secrets/
